@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gioco dell'Oca - NSFW Edition</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gioco dell'Oca</h1>
+      <div class="subtitle">NSFW Edition</div>
+    </header>
+
+    <div class="game-layout">
+      <div class="board-wrapper">
+        <div id="board"></div>
+      </div>
+
+      <div class="sidebar">
+        <div class="player-list">
+          <h3>Giocatori</h3>
+          <div id="player-list">
+            <div class="player-info" data-player="0">
+              <span class="pi-avatar" style="background:#ff3344;color:#fff">R</span>
+              <span class="pi-name">Rossi</span>
+              <span class="pi-pos">Partenza</span>
+            </div>
+            <div class="player-info" data-player="1">
+              <span class="pi-avatar" style="background:#3388ff;color:#fff">B</span>
+              <span class="pi-name">Blu</span>
+              <span class="pi-pos">Partenza</span>
+            </div>
+            <div class="player-info" data-player="2">
+              <span class="pi-avatar" style="background:#33dd77;color:#fff">V</span>
+              <span class="pi-name">Verdi</span>
+              <span class="pi-pos">Partenza</span>
+            </div>
+            <div class="player-info" data-player="3">
+              <span class="pi-avatar" style="background:#ffcc00;color:#1a0800">O</span>
+              <span class="pi-name">Oro</span>
+              <span class="pi-pos">Partenza</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dice-area">
+          <div class="turn-label">Turno di</div>
+          <span id="current-player" style="color:#ff3344">Rossi</span>
+          <div class="dice-container">
+            <div id="dice">⚀</div>
+          </div>
+          <div style="font-size:0.75em;color:var(--text-dim);margin-bottom:10px;font-weight:600">
+            Risultato: <span id="dice-result">?</span>
+          </div>
+          <button id="roll-btn">Tira i Dadi</button>
+          <button id="restart-btn">Nuova Partita</button>
+        </div>
+      </div>
+
+      <div class="game-log">
+        <h4>Log Partita</h4>
+        <div id="game-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="event-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="event-title">Evento</h2>
+      <p id="event-desc"></p>
+      <p class="event-extra" id="event-extra"></p>
+      <button class="modal-close">Continua</button>
+    </div>
+  </div>
+
+  <div id="confetti-container" class="confetti-container" style="display:none"></div>
+
+  <script src="js/board.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
